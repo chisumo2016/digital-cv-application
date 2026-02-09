@@ -2,7 +2,14 @@
   "hash": "26552e12",
   "configHash": "0a32013b",
   "lockfileHash": "e6c9116b",
-  "browserHash": "3e876da6",
-  "optimized": {},
+  "browserHash": "e9ed971c",
+  "optimized": {
+    "axios": {
+      "src": "../../node_modules/axios/index.js",
+      "file": "axios.js",
+      "fileHash": "7c94d169",
+      "needsInterop": false
+    }
+  },
   "chunks": {}
 }
