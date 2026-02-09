@@ -12,8 +12,7 @@ This project focuses on building a clean, professional digital Résumé that sho
 
 This project is available through [CodeArch](https://codearch.app) - a curated collection of development projects broken down into manageable, step-by-step tasks. The Single Page Digital Résumé project guides you through building a complete Laravel application while learning core framework concepts.
 
-📺 **[Watch the complete build process](https://youtu.be/mLTqmPnIU1k)** as we code together, building this entire application from scratch and explaining each step and decision along the way.
-## 🚀 Quick Start
+
 
 ### Installation
 
